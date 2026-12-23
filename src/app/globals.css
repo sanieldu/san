@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Every colour on the site lives here. To swap the pop colour, change --coral. */
+:root {
+  --foam: #f7fbfc;
+  --haze: #e6f2f7;
+  --sky: #bfe0ee;
+  --shallow: #5db3cc;
+  --sea: #2e86ab;
+  --deep: #123e5c;
+  --dusk: #0b2a45;
+  --ink: #0c2338;
+  --ink-soft: #3a556b;
+  --rule: #c3d6e0;
+  --sand: #e8e2d6;
+  --coral: #e85c46;
+}
+
+@theme inline {
+  --color-foam: var(--foam);
+  --color-haze: var(--haze);
+  --color-sky: var(--sky);
+  --color-shallow: var(--shallow);
+  --color-sea: var(--sea);
+  --color-deep: var(--deep);
+  --color-dusk: var(--dusk);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-rule: var(--rule);
+  --color-sand: var(--sand);
+  --color-coral: var(--coral);
+  --font-serif: var(--font-gilda), Georgia, serif;
+  --font-sans: var(--font-albert), ui-sans-serif, sans-serif;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  background: var(--haze);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
